@@ -1,0 +1,1115 @@
+{
+  "0": {
+    "slug": "glute-bridge",
+    "status": "matched",
+    "note": "仰卧臀桥。按文字要求控制高度，不追求顶到最高。",
+    "focus": "髋部抬起",
+    "stable": "肩背与双脚接触",
+    "frames": [
+      "assets/glute-bridge/frame-1.svg",
+      "assets/glute-bridge/frame-2.svg",
+      "assets/glute-bridge/frame-3.svg"
+    ],
+    "gif": "assets/glute-bridge/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          305,
+          270
+        ],
+        [
+          305,
+          265
+        ],
+        [
+          300,
+          332
+        ]
+      ],
+      "stable": [
+        [
+          400,
+          355
+        ],
+        [
+          400,
+          355
+        ],
+        [
+          400,
+          355
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/glute-bridge/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "1": {
+    "slug": "clamshell",
+    "status": "reference",
+    "note": "素材带有弹力带；本动作可不使用弹力带。只参考开合膝盖的方向，保持脚跟接触。",
+    "focus": "上侧膝盖打开",
+    "stable": "脚跟接触、骨盆稳定",
+    "frames": [
+      "assets/clamshell/frame-1.svg",
+      "assets/clamshell/frame-2.svg",
+      "assets/clamshell/frame-3.svg"
+    ],
+    "gif": "assets/clamshell/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          115,
+          200
+        ],
+        [
+          112,
+          270
+        ],
+        [
+          108,
+          310
+        ]
+      ],
+      "stable": [
+        [
+          55,
+          318
+        ],
+        [
+          55,
+          318
+        ],
+        [
+          55,
+          318
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/clamshell/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "3": {
+    "slug": "side-lying-leg-raise",
+    "status": "matched",
+    "note": "侧卧抬腿。只在自己能够稳定控制的幅度内练习。",
+    "focus": "上侧腿抬起",
+    "stable": "骨盆和躯干稳定",
+    "frames": [
+      "assets/side-lying-leg-raise/frame-1.svg",
+      "assets/side-lying-leg-raise/frame-2.svg",
+      "assets/side-lying-leg-raise/frame-3.svg"
+    ],
+    "gif": "assets/side-lying-leg-raise/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          367,
+          218
+        ],
+        [
+          370,
+          285
+        ],
+        [
+          375,
+          335
+        ]
+      ],
+      "stable": [
+        [
+          245,
+          315
+        ],
+        [
+          245,
+          315
+        ],
+        [
+          245,
+          315
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/side-lying-leg-raise/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "4": {
+    "slug": "single-leg-glute-bridge",
+    "status": "matched",
+    "note": "单腿臀桥。动作结束后换侧，避免扭转骨盆。",
+    "focus": "髋部伸展",
+    "stable": "支撑脚与肩背接触",
+    "frames": [
+      "assets/single-leg-glute-bridge/frame-1.svg",
+      "assets/single-leg-glute-bridge/frame-2.svg",
+      "assets/single-leg-glute-bridge/frame-3.svg"
+    ],
+    "gif": "assets/single-leg-glute-bridge/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          265,
+          270
+        ],
+        [
+          265,
+          277
+        ],
+        [
+          265,
+          325
+        ]
+      ],
+      "stable": [
+        [
+          405,
+          365
+        ],
+        [
+          405,
+          365
+        ],
+        [
+          405,
+          365
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/single-leg-glute-bridge/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "5": {
+    "slug": "banded-lateral-walk",
+    "status": "reference",
+    "note": "素材把弹力带放在踝部；本站入门方案放在膝上。这里只参考侧移方向，不照搬带子位置。",
+    "focus": "侧向迈步",
+    "stable": "膝盖沿脚尖方向",
+    "frames": [
+      "assets/banded-lateral-walk/frame-1.svg",
+      "assets/banded-lateral-walk/frame-2.svg",
+      "assets/banded-lateral-walk/frame-3.svg"
+    ],
+    "gif": "assets/banded-lateral-walk/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          156,
+          385
+        ],
+        [
+          163,
+          395
+        ],
+        [
+          181,
+          398
+        ]
+      ],
+      "stable": [
+        [
+          273,
+          290
+        ],
+        [
+          273,
+          290
+        ],
+        [
+          273,
+          290
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/banded-lateral-walk/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "6": {
+    "slug": "dumbbell-romanian-deadlift",
+    "status": "matched",
+    "note": "哑铃罗马尼亚硬拉。下放至能保持背部自然的位置即可。",
+    "focus": "髋部向后移动",
+    "stable": "双脚踩稳、背部自然",
+    "frames": [
+      "assets/dumbbell-romanian-deadlift/frame-1.svg",
+      "assets/dumbbell-romanian-deadlift/frame-2.svg",
+      "assets/dumbbell-romanian-deadlift/frame-3.svg"
+    ],
+    "gif": "assets/dumbbell-romanian-deadlift/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          165,
+          235
+        ],
+        [
+          165,
+          235
+        ],
+        [
+          245,
+          270
+        ]
+      ],
+      "stable": [
+        [
+          250,
+          440
+        ],
+        [
+          250,
+          440
+        ],
+        [
+          250,
+          440
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/dumbbell-romanian-deadlift/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "8": {
+    "slug": "wall-sit",
+    "status": "reference",
+    "note": "素材展示较深的靠墙静蹲；本计划要求浅蹲，不必达到图中深度。",
+    "focus": "小幅屈膝",
+    "stable": "背部贴墙、脚掌踩地",
+    "frames": [
+      "assets/wall-sit/frame-1.svg",
+      "assets/wall-sit/frame-2.svg",
+      "assets/wall-sit/frame-3.svg"
+    ],
+    "gif": "assets/wall-sit/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          289,
+          312
+        ],
+        [
+          289,
+          312
+        ],
+        [
+          283,
+          321
+        ]
+      ],
+      "stable": [
+        [
+          220,
+          238
+        ],
+        [
+          220,
+          238
+        ],
+        [
+          220,
+          238
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/wall-sit/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "9": {
+    "slug": "split-squat",
+    "status": "reference",
+    "note": "素材为持哑铃分腿蹲；本站要求无负重并扶稳支撑。仅参考前后站位和屈膝方向。",
+    "focus": "双膝屈伸",
+    "stable": "前脚踩稳、膝沿脚尖",
+    "frames": [
+      "assets/split-squat/frame-1.svg",
+      "assets/split-squat/frame-2.svg",
+      "assets/split-squat/frame-3.svg"
+    ],
+    "gif": "assets/split-squat/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          294,
+          325
+        ],
+        [
+          294,
+          325
+        ],
+        [
+          293,
+          325
+        ]
+      ],
+      "stable": [
+        [
+          360,
+          440
+        ],
+        [
+          360,
+          440
+        ],
+        [
+          360,
+          440
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/split-squat/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "10": {
+    "slug": "step-up",
+    "status": "reference",
+    "note": "素材使用哑铃和较高凳子；本站使用无负重、稳固低台阶。不照搬器械与高度。",
+    "focus": "支撑腿伸展",
+    "stable": "整只脚踩稳台阶",
+    "frames": [
+      "assets/step-up/frame-1.svg",
+      "assets/step-up/frame-2.svg",
+      "assets/step-up/frame-3.svg"
+    ],
+    "gif": "assets/step-up/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          283,
+          265
+        ],
+        [
+          283,
+          265
+        ],
+        [
+          285,
+          265
+        ]
+      ],
+      "stable": [
+        [
+          288,
+          325
+        ],
+        [
+          288,
+          325
+        ],
+        [
+          288,
+          325
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/step-up/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "11": {
+    "slug": "step-down",
+    "status": "matched",
+    "note": "从台阶上站稳，缓慢让另一脚接近地面。按自身控制能力选择低台阶。",
+    "focus": "支撑膝缓慢弯曲",
+    "stable": "支撑脚与骨盆稳定",
+    "frames": [
+      "assets/step-down/frame-1.svg",
+      "assets/step-down/frame-2.svg",
+      "assets/step-down/frame-3.svg"
+    ],
+    "gif": "assets/step-down/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          286,
+          278
+        ],
+        [
+          286,
+          280
+        ],
+        [
+          290,
+          292
+        ]
+      ],
+      "stable": [
+        [
+          293,
+          340
+        ],
+        [
+          293,
+          340
+        ],
+        [
+          293,
+          340
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/step-down/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "18": {
+    "slug": "banded-pallof-press",
+    "status": "matched",
+    "note": "双手前推并抵抗侧向牵拉。固定点必须牢固。",
+    "focus": "双手向前推出",
+    "stable": "躯干与骨盆不转动",
+    "frames": [
+      "assets/banded-pallof-press/frame-1.svg",
+      "assets/banded-pallof-press/frame-2.svg",
+      "assets/banded-pallof-press/frame-3.svg"
+    ],
+    "gif": "assets/banded-pallof-press/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          155,
+          145
+        ],
+        [
+          160,
+          145
+        ],
+        [
+          220,
+          170
+        ]
+      ],
+      "stable": [
+        [
+          237,
+          272
+        ],
+        [
+          237,
+          272
+        ],
+        [
+          237,
+          272
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/banded-pallof-press/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "21": {
+    "slug": "calf-raise",
+    "status": "matched",
+    "note": "扶稳支撑做双脚提踵；前脚掌保持接触。",
+    "focus": "脚跟抬起",
+    "stable": "前脚掌接触、脚踝稳定",
+    "frames": [
+      "assets/calf-raise/frame-1.svg",
+      "assets/calf-raise/frame-2.svg",
+      "assets/calf-raise/frame-3.svg"
+    ],
+    "gif": "assets/calf-raise/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          246,
+          435
+        ],
+        [
+          246,
+          442
+        ],
+        [
+          246,
+          451
+        ]
+      ],
+      "stable": [
+        [
+          280,
+          452
+        ],
+        [
+          280,
+          452
+        ],
+        [
+          280,
+          452
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/calf-raise/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "24": {
+    "slug": "wall-calf-stretch",
+    "status": "matched",
+    "note": "后膝伸直，后脚跟踩地，保持轻微牵拉。",
+    "focus": "身体轻微前移",
+    "stable": "后脚跟持续接触",
+    "frames": [
+      "assets/wall-calf-stretch/frame-1.svg",
+      "assets/wall-calf-stretch/frame-2.svg",
+      "assets/wall-calf-stretch/frame-3.svg"
+    ],
+    "gif": "assets/wall-calf-stretch/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          260,
+          225
+        ],
+        [
+          260,
+          225
+        ],
+        [
+          253,
+          230
+        ]
+      ],
+      "stable": [
+        [
+          120,
+          430
+        ],
+        [
+          120,
+          430
+        ],
+        [
+          120,
+          430
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/wall-calf-stretch/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "27": {
+    "slug": "banded-row",
+    "status": "matched",
+    "note": "向后拉肘后缓慢还原，避免耸肩。",
+    "focus": "肘部向后移动",
+    "stable": "躯干不摆、肩膀下沉",
+    "frames": [
+      "assets/banded-row/frame-1.svg",
+      "assets/banded-row/frame-2.svg",
+      "assets/banded-row/frame-3.svg"
+    ],
+    "gif": "assets/banded-row/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          224,
+          207
+        ],
+        [
+          224,
+          207
+        ],
+        [
+          291,
+          221
+        ]
+      ],
+      "stable": [
+        [
+          253,
+          279
+        ],
+        [
+          253,
+          279
+        ],
+        [
+          253,
+          279
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/banded-row/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "29": {
+    "slug": "doorway-chest-stretch",
+    "status": "reference",
+    "note": "素材为双臂门框拉伸；本站文字为单侧练习。仅参考手臂支撑和轻微前移，不照搬幅度。",
+    "focus": "胸部轻微前移",
+    "stable": "前臂接触、肩部无痛",
+    "frames": [
+      "assets/doorway-chest-stretch/frame-1.svg",
+      "assets/doorway-chest-stretch/frame-2.svg",
+      "assets/doorway-chest-stretch/frame-3.svg"
+    ],
+    "gif": "assets/doorway-chest-stretch/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          254,
+          230
+        ],
+        [
+          254,
+          230
+        ],
+        [
+          254,
+          230
+        ]
+      ],
+      "stable": [
+        [
+          145,
+          195
+        ],
+        [
+          145,
+          195
+        ],
+        [
+          145,
+          195
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/doorway-chest-stretch/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "31": {
+    "slug": "cat-cow-stretch",
+    "status": "reference",
+    "note": "素材包含明显塌腰与抬头；本站只做小幅拱背和回到自然位，避免照搬极端位置。",
+    "focus": "脊柱小幅活动",
+    "stable": "手掌与双膝接触",
+    "frames": [
+      "assets/cat-cow-stretch/frame-1.svg",
+      "assets/cat-cow-stretch/frame-2.svg",
+      "assets/cat-cow-stretch/frame-3.svg"
+    ],
+    "gif": "assets/cat-cow-stretch/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          245,
+          245
+        ],
+        [
+          245,
+          271
+        ],
+        [
+          245,
+          291
+        ]
+      ],
+      "stable": [
+        [
+          340,
+          388
+        ],
+        [
+          340,
+          388
+        ],
+        [
+          340,
+          388
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/cat-cow-stretch/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "35": {
+    "slug": "kneeling-hip-flexor-stretch",
+    "status": "matched",
+    "note": "半跪姿轻收骨盆后小幅前移，后膝放在软垫上。",
+    "focus": "髋部轻微前移",
+    "stable": "骨盆稳定、后膝支撑",
+    "frames": [
+      "assets/kneeling-hip-flexor-stretch/frame-1.svg",
+      "assets/kneeling-hip-flexor-stretch/frame-2.svg",
+      "assets/kneeling-hip-flexor-stretch/frame-3.svg"
+    ],
+    "gif": "assets/kneeling-hip-flexor-stretch/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          265,
+          318
+        ],
+        [
+          265,
+          318
+        ],
+        [
+          265,
+          318
+        ]
+      ],
+      "stable": [
+        [
+          160,
+          400
+        ],
+        [
+          160,
+          400
+        ],
+        [
+          160,
+          400
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/kneeling-hip-flexor-stretch/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "39": {
+    "slug": "jump-squat",
+    "status": "reference",
+    "note": "素材为连续深蹲跳；本站只做低幅跳起，每次落地完全站稳。不按素材高度、深度或节奏练习。",
+    "focus": "屈髋膝起跳与缓冲",
+    "stable": "落地稳定、膝盖朝前",
+    "frames": [
+      "assets/jump-squat/frame-1.svg",
+      "assets/jump-squat/frame-2.svg",
+      "assets/jump-squat/frame-3.svg"
+    ],
+    "gif": "assets/jump-squat/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          305,
+          305
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          327,
+          365
+        ]
+      ],
+      "stable": [
+        [
+          319,
+          439
+        ],
+        [
+          319,
+          439
+        ],
+        [
+          319,
+          439
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/jump-squat/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "40": {
+    "slug": "calf-raise",
+    "status": "hold-reference",
+    "note": "素材为动态提踵；本动作在提踵位置停住，按计划保持时间练习。",
+    "focus": "进入提踵位置",
+    "stable": "前脚掌接触、保持呼吸",
+    "frames": [
+      "assets/calf-raise/frame-1.svg",
+      "assets/calf-raise/frame-2.svg",
+      "assets/calf-raise/frame-3.svg"
+    ],
+    "gif": "assets/calf-raise/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          246,
+          435
+        ],
+        [
+          246,
+          442
+        ],
+        [
+          246,
+          451
+        ]
+      ],
+      "stable": [
+        [
+          280,
+          452
+        ],
+        [
+          280,
+          452
+        ],
+        [
+          280,
+          452
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/calf-raise/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "41": {
+    "slug": "split-squat",
+    "status": "hold-reference",
+    "note": "素材为持哑铃动态分腿蹲；本站无负重扶物浅蹲并保持。请依据文字执行，不照搬负重或动态次数。",
+    "focus": "进入浅蹲位置",
+    "stable": "扶稳支撑、前脚踩实",
+    "frames": [
+      "assets/split-squat/frame-1.svg",
+      "assets/split-squat/frame-2.svg",
+      "assets/split-squat/frame-3.svg"
+    ],
+    "gif": "assets/split-squat/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          294,
+          325
+        ],
+        [
+          294,
+          325
+        ],
+        [
+          293,
+          325
+        ]
+      ],
+      "stable": [
+        [
+          360,
+          440
+        ],
+        [
+          360,
+          440
+        ],
+        [
+          360,
+          440
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/split-squat/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "42": {
+    "slug": "glute-bridge",
+    "status": "hold-reference",
+    "note": "素材为动态臀桥；本动作抬臀后保持，按计划保持时间练习。",
+    "focus": "进入抬臀位置",
+    "stable": "骨盆水平、脚掌踩实",
+    "frames": [
+      "assets/glute-bridge/frame-1.svg",
+      "assets/glute-bridge/frame-2.svg",
+      "assets/glute-bridge/frame-3.svg"
+    ],
+    "gif": "assets/glute-bridge/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          305,
+          270
+        ],
+        [
+          305,
+          265
+        ],
+        [
+          300,
+          332
+        ]
+      ],
+      "stable": [
+        [
+          400,
+          355
+        ],
+        [
+          400,
+          355
+        ],
+        [
+          400,
+          355
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/glute-bridge/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  }
+}

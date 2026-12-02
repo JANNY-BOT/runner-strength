@@ -1,0 +1,491 @@
+{
+  "56": {
+    "slug": "leg-press",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/leg-press/frame-1.svg",
+      "assets/leg-press/frame-2.svg",
+      "assets/leg-press/frame-3.svg"
+    ],
+    "gif": "assets/leg-press/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          275,
+          275
+        ],
+        [
+          265,
+          295
+        ],
+        [
+          250,
+          310
+        ]
+      ],
+      "stable": [
+        [
+          225,
+          370
+        ],
+        [
+          225,
+          370
+        ],
+        [
+          225,
+          370
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/leg-press/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "57": {
+    "slug": "seated-leg-curl",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/seated-leg-curl/frame-1.svg",
+      "assets/seated-leg-curl/frame-2.svg",
+      "assets/seated-leg-curl/frame-3.svg"
+    ],
+    "gif": "assets/seated-leg-curl/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          215,
+          335
+        ],
+        [
+          215,
+          335
+        ],
+        [
+          215,
+          335
+        ]
+      ],
+      "stable": [
+        [
+          275,
+          355
+        ],
+        [
+          275,
+          355
+        ],
+        [
+          275,
+          355
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/seated-leg-curl/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "58": {
+    "slug": "leg-extension",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/leg-extension/frame-1.svg",
+      "assets/leg-extension/frame-2.svg",
+      "assets/leg-extension/frame-3.svg"
+    ],
+    "gif": "assets/leg-extension/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          215,
+          315
+        ],
+        [
+          215,
+          320
+        ],
+        [
+          215,
+          325
+        ]
+      ],
+      "stable": [
+        [
+          280,
+          335
+        ],
+        [
+          280,
+          335
+        ],
+        [
+          280,
+          335
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/leg-extension/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "59": {
+    "slug": "hip-abduction-machine",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/hip-abduction-machine/frame-1.svg",
+      "assets/hip-abduction-machine/frame-2.svg",
+      "assets/hip-abduction-machine/frame-3.svg"
+    ],
+    "gif": "assets/hip-abduction-machine/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          255,
+          285
+        ],
+        [
+          255,
+          285
+        ],
+        [
+          255,
+          285
+        ]
+      ],
+      "stable": [
+        [
+          255,
+          325
+        ],
+        [
+          255,
+          325
+        ],
+        [
+          255,
+          325
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/hip-abduction-machine/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "60": {
+    "slug": "lat-pulldown",
+    "status": "reference",
+    "note": "来源为背侧视角，拉杆前后位置不易判断；只参考肘部下拉方向。本站执行胸前下拉，不做颈后下拉。",
+    "frames": [
+      "assets/lat-pulldown/frame-1.svg",
+      "assets/lat-pulldown/frame-2.svg",
+      "assets/lat-pulldown/frame-3.svg"
+    ],
+    "gif": "assets/lat-pulldown/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          210,
+          230
+        ],
+        [
+          210,
+          230
+        ],
+        [
+          190,
+          100
+        ]
+      ],
+      "stable": [
+        [
+          245,
+          350
+        ],
+        [
+          245,
+          350
+        ],
+        [
+          245,
+          350
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/lat-pulldown/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "61": {
+    "slug": "seated-row",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/seated-row/frame-1.svg",
+      "assets/seated-row/frame-2.svg",
+      "assets/seated-row/frame-3.svg"
+    ],
+    "gif": "assets/seated-row/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          140,
+          250
+        ],
+        [
+          190,
+          250
+        ],
+        [
+          250,
+          250
+        ]
+      ],
+      "stable": [
+        [
+          370,
+          375
+        ],
+        [
+          370,
+          375
+        ],
+        [
+          370,
+          375
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/seated-row/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "62": {
+    "slug": "machine-chest-press",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/machine-chest-press/frame-1.svg",
+      "assets/machine-chest-press/frame-2.svg",
+      "assets/machine-chest-press/frame-3.svg"
+    ],
+    "gif": "assets/machine-chest-press/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          180,
+          145
+        ],
+        [
+          180,
+          145
+        ],
+        [
+          210,
+          175
+        ]
+      ],
+      "stable": [
+        [
+          275,
+          280
+        ],
+        [
+          275,
+          280
+        ],
+        [
+          275,
+          280
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/machine-chest-press/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "63": {
+    "slug": "seated-calf-raise",
+    "status": "matched",
+    "note": "按所用机型调整座椅、支点与起始位置；从轻阻力开始，不照搬示范幅度。",
+    "frames": [
+      "assets/seated-calf-raise/frame-1.svg",
+      "assets/seated-calf-raise/frame-2.svg",
+      "assets/seated-calf-raise/frame-3.svg"
+    ],
+    "gif": "assets/seated-calf-raise/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          200,
+          400
+        ],
+        [
+          200,
+          400
+        ],
+        [
+          200,
+          400
+        ]
+      ],
+      "stable": [
+        [
+          220,
+          420
+        ],
+        [
+          220,
+          420
+        ],
+        [
+          220,
+          420
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/seated-calf-raise/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "64": {
+    "slug": "pallof-press",
+    "status": "matched",
+    "note": "中间来源帧过淡，采用起止两帧循环；保持胸口与骨盆朝前，不随手柄转身。",
+    "frames": [
+      "assets/pallof-press/frame-1.svg",
+      "assets/pallof-press/frame-1.svg",
+      "assets/pallof-press/frame-3.svg"
+    ],
+    "gif": "assets/pallof-press/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          135,
+          230
+        ],
+        [
+          135,
+          230
+        ],
+        [
+          100,
+          230
+        ]
+      ],
+      "stable": [
+        [
+          195,
+          335
+        ],
+        [
+          195,
+          335
+        ],
+        [
+          195,
+          335
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/pallof-press/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "65": {
+    "type": "video",
+    "status": "public-video",
+    "provider": "youtube",
+    "videoId": "v5St9Ig0ja4",
+    "author": "South Tees",
+    "source": "https://www.southtees.nhs.uk/resources/pelvic-tilt/",
+    "title": "Pelvic tilt",
+    "note": "观察轻柔的骨盆转动与自然呼吸，不用力压腰，也不要求消除站立时的自然腰曲。",
+    "watchUrl": "https://www.youtube.com/watch?v=v5St9Ig0ja4",
+    "license": "原作者版权；仅原平台播放或链接，不提供转载授权",
+    "checkedAt": "2026-12-01",
+    "remoteTitle": "Pelvic tilt",
+    "embedVerified": true
+  },
+  "66": {
+    "type": "video",
+    "status": "public-video",
+    "provider": "youtube",
+    "videoId": "ZZHb8yp7oTM",
+    "author": "NHS inform",
+    "source": "https://www.youtube.com/watch?v=ZZHb8yp7oTM",
+    "title": "Wall slide",
+    "note": "只在舒适范围内上滑；不为了贴墙或抬高而耸肩、挺腰。",
+    "watchUrl": "https://www.youtube.com/watch?v=ZZHb8yp7oTM",
+    "license": "原作者版权；仅原平台播放或链接，不提供转载授权",
+    "checkedAt": "2026-12-01",
+    "remoteTitle": "Wall slide",
+    "embedVerified": true
+  }
+}

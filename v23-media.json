@@ -1,0 +1,665 @@
+{
+  "43": {
+    "slug": "single-leg-romanian-deadlift",
+    "status": "reference",
+    "note": "来源为负重单腿硬拉。本入门版必须扶稳支撑且不持哑铃，只参考髋铰链方向。",
+    "frames": [
+      "assets/single-leg-romanian-deadlift/frame-1.svg",
+      "assets/single-leg-romanian-deadlift/frame-2.svg",
+      "assets/single-leg-romanian-deadlift/frame-3.svg"
+    ],
+    "gif": "assets/single-leg-romanian-deadlift/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          225,
+          205
+        ],
+        [
+          225,
+          235
+        ],
+        [
+          235,
+          305
+        ]
+      ],
+      "stable": [
+        [
+          285,
+          433
+        ],
+        [
+          282,
+          433
+        ],
+        [
+          265,
+          433
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/single-leg-romanian-deadlift/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "44": {
+    "slug": "single-leg-romanian-deadlift",
+    "status": "matched",
+    "note": "只在可控幅度内下放，哑铃不必触地。",
+    "frames": [
+      "assets/single-leg-romanian-deadlift/frame-1.svg",
+      "assets/single-leg-romanian-deadlift/frame-2.svg",
+      "assets/single-leg-romanian-deadlift/frame-3.svg"
+    ],
+    "gif": "assets/single-leg-romanian-deadlift/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          225,
+          205
+        ],
+        [
+          225,
+          235
+        ],
+        [
+          235,
+          305
+        ]
+      ],
+      "stable": [
+        [
+          285,
+          433
+        ],
+        [
+          282,
+          433
+        ],
+        [
+          265,
+          433
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/single-leg-romanian-deadlift/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "45": {
+    "slug": "nordic-hamstring-curl",
+    "status": "reference",
+    "note": "来源展示北欧腿弯举。本版只做小幅离心，用手接撑并辅助返回，不要求主动拉回。",
+    "frames": [
+      "assets/nordic-hamstring-curl/frame-1.svg",
+      "assets/nordic-hamstring-curl/frame-2.svg",
+      "assets/nordic-hamstring-curl/frame-3.svg"
+    ],
+    "gif": "assets/nordic-hamstring-curl/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          220,
+          355
+        ],
+        [
+          235,
+          365
+        ],
+        [
+          250,
+          370
+        ]
+      ],
+      "stable": [
+        [
+          110,
+          385
+        ],
+        [
+          110,
+          385
+        ],
+        [
+          110,
+          385
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/nordic-hamstring-curl/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "46": {
+    "slug": "nordic-hamstring-curl",
+    "status": "reference",
+    "note": "素材只展示前倾位置，未展示失控接撑；双手应随时准备保护，不能照搬交叉抱胸姿势。",
+    "frames": [
+      "assets/nordic-hamstring-curl/frame-1.svg",
+      "assets/nordic-hamstring-curl/frame-2.svg",
+      "assets/nordic-hamstring-curl/frame-3.svg"
+    ],
+    "gif": "assets/nordic-hamstring-curl/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          220,
+          355
+        ],
+        [
+          235,
+          365
+        ],
+        [
+          250,
+          370
+        ]
+      ],
+      "stable": [
+        [
+          110,
+          385
+        ],
+        [
+          110,
+          385
+        ],
+        [
+          110,
+          385
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/nordic-hamstring-curl/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "47": {
+    "slug": "bodyweight-squat",
+    "status": "matched",
+    "note": "下蹲深度以可控、无痛为准。",
+    "frames": [
+      "assets/bodyweight-squat/frame-1.svg",
+      "assets/bodyweight-squat/frame-2.svg",
+      "assets/bodyweight-squat/frame-3.svg"
+    ],
+    "gif": "assets/bodyweight-squat/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          190,
+          290
+        ],
+        [
+          185,
+          310
+        ],
+        [
+          206,
+          370
+        ]
+      ],
+      "stable": [
+        [
+          170,
+          432
+        ],
+        [
+          170,
+          432
+        ],
+        [
+          170,
+          432
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/bodyweight-squat/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "48": {
+    "slug": "goblet-squat",
+    "status": "matched",
+    "note": "从轻重量和可控深度开始。",
+    "frames": [
+      "assets/goblet-squat/frame-1.svg",
+      "assets/goblet-squat/frame-2.svg",
+      "assets/goblet-squat/frame-3.svg"
+    ],
+    "gif": "assets/goblet-squat/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          163,
+          315
+        ],
+        [
+          176,
+          333
+        ],
+        [
+          188,
+          372
+        ]
+      ],
+      "stable": [
+        [
+          150,
+          440
+        ],
+        [
+          150,
+          440
+        ],
+        [
+          150,
+          440
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/goblet-squat/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "49": {
+    "slug": "reverse-lunge",
+    "status": "reference",
+    "note": "本计划为无负重版本；若素材含负重，只参考后撤与屈膝方向。",
+    "frames": [
+      "assets/reverse-lunge/frame-1.svg",
+      "assets/reverse-lunge/frame-2.svg",
+      "assets/reverse-lunge/frame-3.svg"
+    ],
+    "gif": "assets/reverse-lunge/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          362,
+          357
+        ],
+        [
+          350,
+          330
+        ],
+        [
+          280,
+          365
+        ]
+      ],
+      "stable": [
+        [
+          374,
+          454
+        ],
+        [
+          370,
+          454
+        ],
+        [
+          280,
+          454
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/reverse-lunge/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "50": {
+    "slug": "bird-dog",
+    "status": "matched",
+    "note": "强调向远处延伸，不是尽量抬高手脚。",
+    "frames": [
+      "assets/bird-dog/frame-1.svg",
+      "assets/bird-dog/frame-2.svg",
+      "assets/bird-dog/frame-3.svg"
+    ],
+    "gif": "assets/bird-dog/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          360,
+          225
+        ],
+        [
+          340,
+          200
+        ],
+        [
+          140,
+          220
+        ]
+      ],
+      "stable": [
+        [
+          244,
+          250
+        ],
+        [
+          233,
+          248
+        ],
+        [
+          277,
+          244
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/bird-dog/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "51": {
+    "slug": "dead-bug",
+    "status": "reference",
+    "note": "素材部分帧有抬头，本计划头肩放松贴垫；只参考对侧手脚伸展，不照搬抬头或腿部幅度。",
+    "frames": [
+      "assets/dead-bug/frame-1.svg",
+      "assets/dead-bug/frame-2.svg",
+      "assets/dead-bug/frame-3.svg"
+    ],
+    "gif": "assets/dead-bug/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          320,
+          300
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          330,
+          245
+        ]
+      ],
+      "stable": [
+        [
+          263,
+          312
+        ],
+        [
+          263,
+          328
+        ],
+        [
+          263,
+          328
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/dead-bug/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "52": {
+    "slug": "side-plank",
+    "status": "hold-reference",
+    "note": "本动作为直腿等长保持；根据计划停留，不照搬素材的重复起落。",
+    "frames": [
+      "assets/side-plank/frame-1.svg",
+      "assets/side-plank/frame-2.svg",
+      "assets/side-plank/frame-3.svg"
+    ],
+    "gif": "assets/side-plank/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          241,
+          254
+        ],
+        [
+          241,
+          254
+        ],
+        [
+          241,
+          254
+        ]
+      ],
+      "stable": [
+        [
+          403,
+          324
+        ],
+        [
+          403,
+          324
+        ],
+        [
+          403,
+          324
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/side-plank/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "53": {
+    "slug": "wall-push-up",
+    "status": "matched",
+    "note": "调整脚与墙的距离，使每次推起可控。",
+    "frames": [
+      "assets/wall-push-up/frame-1.svg",
+      "assets/wall-push-up/frame-2.svg",
+      "assets/wall-push-up/frame-3.svg"
+    ],
+    "gif": "assets/wall-push-up/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          299,
+          148
+        ],
+        [
+          299,
+          180
+        ],
+        [
+          299,
+          180
+        ]
+      ],
+      "stable": [
+        [
+          382,
+          126
+        ],
+        [
+          382,
+          126
+        ],
+        [
+          382,
+          126
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/wall-push-up/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "54": {
+    "slug": "push-up",
+    "status": "matched",
+    "note": "幅度与次数以整段身体同步移动为准。",
+    "frames": [
+      "assets/push-up/frame-1.svg",
+      "assets/push-up/frame-2.svg",
+      "assets/push-up/frame-3.svg"
+    ],
+    "gif": "assets/push-up/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          201,
+          275
+        ],
+        [
+          201,
+          275
+        ],
+        [
+          201,
+          315
+        ]
+      ],
+      "stable": [
+        [
+          196,
+          353
+        ],
+        [
+          196,
+          353
+        ],
+        [
+          196,
+          353
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/push-up/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  },
+  "55": {
+    "slug": "single-leg-calf-raise",
+    "status": "reference",
+    "note": "本动作扶物、平地、无负重；只参考单侧提踵，保留手扶支撑。",
+    "frames": [
+      "assets/single-leg-calf-raise/frame-1.svg",
+      "assets/single-leg-calf-raise/frame-2.svg",
+      "assets/single-leg-calf-raise/frame-3.svg"
+    ],
+    "gif": "assets/single-leg-calf-raise/loop.gif",
+    "sequence": [
+      2,
+      1,
+      0,
+      1
+    ],
+    "markers": {
+      "focus": [
+        [
+          215,
+          420
+        ],
+        [
+          215,
+          415
+        ],
+        [
+          215,
+          425
+        ]
+      ],
+      "stable": [
+        [
+          213,
+          461
+        ],
+        [
+          213,
+          461
+        ],
+        [
+          213,
+          461
+        ]
+      ]
+    },
+    "source": "https://bryllim.github.io/workout-guide/exercises/single-leg-calf-raise/",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "author": "Bryl Lim / Everkinetic"
+  }
+}
