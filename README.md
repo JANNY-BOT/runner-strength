@@ -9,24 +9,6 @@
 
 作者与版权页脚、关于与更新页、问题反馈草稿及 Issues 入口，以及 GitHub 项目需要的更新日志、维护日志与问题模板。训练推荐与动作库延续 V2.4。
 
-## 发布到 GitHub Pages
-
-1. 在自己的 GitHub 账号中创建仓库。需要接收问题时，在仓库设置中开启 Issues。
-2. 将 **V2.5 文件夹里面的文件和子目录** 上传到仓库根目录：根目录应直接包含 index.html、site-config.js、assets/、licenses/、.github/ 等。不要只上传 index.html，也不要只上传外层 V2.5 文件夹。
-3. 推荐用 Git 或 GitHub Desktop 上传完整目录（含隐藏文件）；使用网页上传时请确认 .nojekyll 与 .github/ 也已上传。保留素材与署名文件。
-4. 在仓库 **Settings → Pages → Build and deployment** 中，Source 选 **Deploy from a branch**，Branch 选保存网页的分支（通常 main），文件夹选 **/(root)**，保存。
-5. 等待 GitHub 构建完成，使用 Pages 设置页给出的地址测试。代码已使用相对资源路径，支持项目地址下的子目录。
-
-官方说明：[配置 GitHub Pages 发布来源](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。本项目含 .nojekyll，不需要 Jekyll 或构建步骤。当前交付仅为本地发布文件，尚未创建仓库或实际部署。
-
-## 作者与仓库配置
-
-修改 site-config.js 中的 author、authorUrl、version、updatedAt、repositoryUrl。updatedAt 是维护者明确填写的页面更新时间，不随访客刷新自动变化。
-
-repositoryUrl 暂留空，因为仓库还未建立。发布到 JANNY-BOT 的 github.io 域名后，网页会根据项目路径识别仓库；账号根站点按同名 github.io 仓库识别。自定义域名或其他账号下部署时，请填写真实仓库 URL。
-
-不要在配置中填写 GitHub Token、密码或其他密钥。此网页无需访问私有 API。
-
 ## 问题反馈
 
 - 网页反馈页先生成草稿并展示预览，不自动提交或上传训练数据。
